@@ -1,6 +1,6 @@
 # 敌人掉落调节器 / Monster Drop Tuner
 
-官方 ID：`Local.MonsterDropTuner`　|　版本：1.0.1　|　框架：DTMAPI 0.7.7+
+官方 ID：`Local.MonsterDropTuner`　|　版本：1.0.0　|　框架：DTMAPI 0.7.7+
 
 ## 中文
 

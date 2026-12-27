@@ -2,7 +2,7 @@
 
 > English version: [MonsterDropTuner-en.md](MonsterDropTuner-en.md)
 
-- 版本：1.0.1（默认敌人 10 倍掉落）　|　UniqueID：`Local.MonsterDropTuner`
+- 版本：1.0.0（默认敌人 10 倍掉落）　|　UniqueID：`Local.MonsterDropTuner`
 - 编译：.NET SDK 6.0.428 / netstandard2.1，`dotnet build -c Release`，0 警告 0 错误
 - 依据：2026-12-23 20:50 最新启动日志 + `DSH.DolocTownQoL` 1.0.6 反编译 + 游戏本体 `Assembly-CSharp.dll` 反编译
 
@@ -130,7 +130,7 @@ Monster.Kill()
 
 验证步骤：
 
-1. 启动游戏，打开 `DTMAPI/logs/latest.log`，确认出现 `[Local.MonsterDropTuner] 已加载 v1.0.1：补丁 2 成功 / 0 失败；敌人全局倍率=10`；
+1. 启动游戏，打开 `DTMAPI/logs/latest.log`，确认出现 `[Local.MonsterDropTuner] 已加载 v1.0.0：补丁 2 成功 / 0 失败；敌人全局倍率=10`；
 2. 在 Mod 页面（`F8`）确认「敌人掉落调节器」已启用；
 3. 设置 `GlobalMultiplier` 与 `DebugLog=true` 后，一边用工具采集、一边击败敌人，观察日志中敌人掉物的倍率是否等于你设定值而非工具倍率；
 4. 确认普通采集掉落仍按"多洛可优化"的铜/铁/钢/金/钛倍率正常翻倍。

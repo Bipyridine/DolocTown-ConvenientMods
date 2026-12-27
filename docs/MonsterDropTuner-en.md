@@ -1,6 +1,6 @@
 # Monster Drop Tuner · English Guide
 
-Official ID: `Local.MonsterDropTuner` · Version 1.0.1 · Framework: DTMAPI 0.7.7+
+Official ID: `Local.MonsterDropTuner` · Version 1.0.0 · Framework: DTMAPI 0.7.7+
 
 ## Features
 

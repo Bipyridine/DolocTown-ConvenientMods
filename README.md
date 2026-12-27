@@ -9,7 +9,7 @@
 | 功能名称 | 目录 / 官方 ID | 版本 | 核心功能 |
 |---|---|---|---|
 | **加工批量操作** | `mods/ProcessingBatchTuner/` · `Local.ProcessingBatchTuner` | 1.2.1 | 加工设备四档鼠标批量操作、DSH 并行加工加速、共享储物全页参与批量制作 |
-| **敌人掉落调节器** | `mods/MonsterDropTuner/` · `Local.MonsterDropTuner` | 1.0.1 | 敌人掉落独立倍率与掉率权重、屏蔽采集工具倍率对敌人掉落的串扰 |
+| **敌人掉落调节器** | `mods/MonsterDropTuner/` · `Local.MonsterDropTuner` | 1.0.0 | 敌人掉落独立倍率与掉率权重、屏蔽采集工具倍率对敌人掉落的串扰 |
 
 ### 1.1 加工批量操作（ProcessingBatchTuner）
 
@@ -86,7 +86,7 @@ dotnet build -c Release
 4. 启动游戏，在官方 Mod 列表确认显示「加工批量操作」「敌人掉落调节器」并处于启用状态；F8「Mod 配置」中可实时调整全部参数。
 5. 验证：查看 `<游戏目录>\DTMAPI\logs\latest.log`，应出现：
    - `[Local.ProcessingBatchTuner] 已加载 v1.2.1：补丁 17 成功 / 0 失败 ...`
-   - `[Local.MonsterDropTuner] 已加载 v1.0.1：补丁 2 成功 / 0 失败 ...`
+   - `[Local.MonsterDropTuner] 已加载 v1.0.0：补丁 2 成功 / 0 失败 ...`
 
 ## 三、配置说明
 
@@ -154,7 +154,7 @@ A collection of DTMAPI local patches for **Doloc Town**. Each mod is a standalon
 | Display name | Folder / Official ID | Version | Highlights |
 |---|---|---|---|
 | **Processing Batch Tuner** | `mods/ProcessingBatchTuner/` · `Local.ProcessingBatchTuner` | 1.2.1 | Four-tier mouse batch controls for crafting machines, DSH parallel processing speed multiplier, all shared-storage pages participating in batch crafting |
-| **Monster Drop Tuner** | `mods/MonsterDropTuner/` · `Local.MonsterDropTuner` | 1.0.1 | Independent monster loot multiplier & weight tuning, suppress gathering-tool multiplier bleed onto monster drops |
+| **Monster Drop Tuner** | `mods/MonsterDropTuner/` · `Local.MonsterDropTuner` | 1.0.0 | Independent monster loot multiplier & weight tuning, suppress gathering-tool multiplier bleed onto monster drops |
 
 **Processing Batch Tuner** covers all 11 `use_conversion_mode=true` machines (plant data analyzer, gene extractor, seed compactor, grinder, brewing barrel, pickling jar, drying box and their large variants, aging rack) plus the garbage shredder. Left click = whole slot, right click = 1 item, Shift+Right Click = half, Shift+Left Click = configurable amount (default 10, 1~999); Q/E/F are blocked in these UIs to prevent vanilla `QuickPut` item loss. The native operation tip bar shows the exact active semantics. `DshProcessingSpeed` (default 10) divides the `UnitTime` of the 4 DSH-expanded machines, which otherwise bypass all speed mods. `IncludeAllSharedPages` merges every shared-storage virtual page into `RecipePanelUiState.inventoriesAround`, fixing batch crafting ignoring materials in later boxes.
 

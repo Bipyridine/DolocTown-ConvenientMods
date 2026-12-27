@@ -9,7 +9,7 @@
 | Mod 名称 | 作者 | 创意工坊链接 | 本仓库涉及版本 | 关系 |
 |---|---|---|---|---|
 | 多洛可储物（DSH.DolocTownStorage） | DSH | https://steamcommunity.com/sharedfiles/filedetails/?id=3853435699 | 1.0.2 ~ 1.0.3 | 运行时 Harmony 补丁 + 运行时调用其公开桥接方法 |
-| 多洛可优化（DSH.DolocTownQoL） | DSH | https://steamcommunity.com/sharedfiles/filedetails/?id=3853435785 | 1.0.6 / 1.0.11 | 运行时临时屏蔽其工具上下文静态字段（仅敌人掉落期间） |
+| 多洛可优化（DSH.DolocTownQoL） | DSH | https://steamcommunity.com/sharedfiles/filedetails/?id=3853435785 | 1.0.6 / 1.0.01 | 运行时临时屏蔽其工具上下文静态字段（仅敌人掉落期间） |
 | Doloc QoL Tweaks（Local.DolocInstantCraft） | looking for egirl | https://steamcommunity.com/sharedfiles/filedetails/?id=3808503458 | 0.5.3 | 无直接补丁，仅作共存验证 |
 | Better Recipes / 更好菜谱（DshAllRecipes） | 塞尔达高手 | https://steamcommunity.com/sharedfiles/filedetails/?id=3852434279 | 0.3.3 | 无直接补丁，仅作共存验证 |
 | DTMAPI | Yuuka | https://steamcommunity.com/sharedfiles/filedetails/?id=3743016467 | 0.7.7+ | 框架依赖（`DtmMod`、`IDtmHelper`、`IDtmConfigMenuApi`、`IManifest`） |
@@ -70,7 +70,7 @@ This repository contains only original DTMAPI patch source code and documentatio
 | Mod | Author | Workshop URL | Versions referenced | Relationship |
 |---|---|---|---|---|
 | Doloc Town Shared Storage (DSH.DolocTownStorage) | DSH | https://steamcommunity.com/sharedfiles/filedetails/?id=3853435699 | 1.0.2 ~ 1.0.3 | Runtime Harmony patches + calls to its public bridge methods |
-| Doloc Town QoL (DSH.DolocTownQoL) | DSH | https://steamcommunity.com/sharedfiles/filedetails/?id=3853435785 | 1.0.6 / 1.0.11 | Temporary suppression of tool-context static fields, only during monster drops |
+| Doloc Town QoL (DSH.DolocTownQoL) | DSH | https://steamcommunity.com/sharedfiles/filedetails/?id=3853435785 | 1.0.6 / 1.0.01 | Temporary suppression of tool-context static fields, only during monster drops |
 | Doloc QoL Tweaks (Local.DolocInstantCraft) | looking for egirl | https://steamcommunity.com/sharedfiles/filedetails/?id=3808503458 | 0.5.3 | No direct patch; coexistence only |
 | Better Recipes (DshAllRecipes) | 塞尔达高手 | https://steamcommunity.com/sharedfiles/filedetails/?id=3852434279 | 0.3.3 | No direct patch; coexistence only |
 | DTMAPI | Yuuka | https://steamcommunity.com/sharedfiles/filedetails/?id=3743016467 | 0.7.7+ | Framework dependency |
