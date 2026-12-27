@@ -1,0 +1,77 @@
+name: Publish Mod Release
+
+# 发布通道：把本地 dotnet build -c Release 生成的两个 DLL 放入 release-assets/ 后，
+# 推送 v* 标签（或在 Actions 页面手动触发），即可自动生成 Release 与下载压缩包。
+#
+# 注意：本仓库不包含游戏本体 Assembly-CSharp.dll 与 DTMAPI 程序集，
+# 因此 CI 无法独立完成编译；DLL 需由维护者在本地编译后放入 release-assets/。
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check release assets
+        id: check
+        shell: bash
+        run: |
+          mkdir -p release-assets
+          missing=0
+          for f in \
+            "release-assets/Local.ProcessingBatchTuner.dll" \
+            "release-assets/Local.MonsterDropTuner.dll"; do
+            if [ ! -s "$f" ]; then
+              echo "::warning::Missing $f"
+              missing=1
+            fi
+          done
+          if [ "$missing" -eq 0 ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "请先在本地执行 dotnet build -c Release，并将两个 DLL 放入 release-assets/ 后重新打标签。"
+          fi
+
+      - name: Package archive
+        if: steps.check.outputs.ready == 'true'
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          mkdir -p "dist/${TAG}"
+          cp release-assets/Local.ProcessingBatchTuner.dll "dist/${TAG}/"
+          cp release-assets/Local.MonsterDropTuner.dll "dist/${TAG}/"
+          cp mods/ProcessingBatchTuner/manifest.json "dist/${TAG}/Local.ProcessingBatchTuner.manifest.json"
+          cp mods/ProcessingBatchTuner/info.json "dist/${TAG}/Local.ProcessingBatchTuner.info.json"
+          cp mods/MonsterDropTuner/manifest.json "dist/${TAG}/Local.MonsterDropTuner.manifest.json"
+          cp mods/MonsterDropTuner/info.json "dist/${TAG}/Local.MonsterDropTuner.info.json"
+          cp README.md NOTICE.md LICENSE "dist/${TAG}/"
+          (cd dist && zip -r "DolocTown-ConvenientMods-${TAG}.zip" "${TAG}")
+
+      - name: Create GitHub Release
+        if: steps.check.outputs.ready == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          body: |
+            ## 下载与安装 / Download & Install
+
+            下载 `DolocTown-ConvenientMods-<tag>.zip`，按仓库 [README.md](https://github.com/Bipyridine/DolocTown-ConvenientMods#二安装教程) 中的安装教程部署到：
+            `%LOCALAPPDATA%\RedSawGames\DolocTown\MODS\ProcessingBatchTuner\` 与 `...\MODS\MonsterDropTuner\`。
+
+            压缩包内已包含两个 DLL 与各自 `manifest.json` / `info.json`，以及 README、NOTICE、LICENSE。
+            详见 [NOTICE.md](https://github.com/Bipyridine/DolocTown-ConvenientMods/blob/main/NOTICE.md) 的第三方署名与补丁位置说明。
+          files: |
+            dist/DolocTown-ConvenientMods-*.zip
+            release-assets/Local.ProcessingBatchTuner.dll
+            release-assets/Local.MonsterDropTuner.dll

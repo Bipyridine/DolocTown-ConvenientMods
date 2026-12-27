@@ -1,0 +1,15 @@
+{
+  "ManifestVersion": 2,
+  "UniqueID": "Local.MonsterDropTuner",
+  "Name": "敌人掉落调节器",
+  "Author": "Local",
+  "Version": "1.0.0",
+  "Description": "独立调节敌人掉落倍率与权重，屏蔽采集工具倍率对敌人掉落的串扰。",
+  "Type": "CodeMod",
+  "CodeModKind": "Advanced",
+  "MinimumDTMApiVersion": "0.7.7",
+  "EntryDll": "Local.MonsterDropTuner.dll",
+  "EntryType": "Local.MonsterDropTuner.ModEntry",
+  "HarmonyOwner": "Local.MonsterDropTuner",
+  "Dependencies": []
+}

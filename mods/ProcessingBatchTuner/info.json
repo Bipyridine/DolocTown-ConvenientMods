@@ -1,0 +1,23 @@
+{
+  "name": "加工批量操作",
+  "author": "Local",
+  "version": "1.2.1",
+  "description": "为全部 11 台转换模式加工设备与垃圾分解机提供四档鼠标操作，并为多洛可储物并行加工提供耗时倍率加速（默认 10 倍）。",
+  "tags": [
+    "Mod",
+    "Gameplay",
+    "Functional",
+    "DTMAPI",
+    "Chinese"
+  ],
+  "localized_name": {
+    "schinese": "加工批量操作",
+    "tchinese": "加工批量操作",
+    "english": "Processing Batch Tuner"
+  },
+  "localized_description": {
+    "schinese": "独立补丁，不改动「多洛可储物」本体，避免工坊更新覆盖。覆盖全部 11 台转换模式加工设备与垃圾分解机：左键整格放入/取出，右键 1 个，Shift+右键一半，Shift+左键按 F8 配置的自定义数量放入/取出（默认 10，可调 1~999）。新增「DSH 加工时间倍率」（默认 10）加速大腌制罐 / 大酿酒桶 / 电力烘干箱 / 窖藏架的并行加工；新增「共享储物全部页参与批量制作」，修复烹饪面板只统计当前页导致靠后箱子原料无法批量制作的问题。Q/E/F 已屏蔽，操作提示栏实时显示当前数量。",
+    "tchinese": "獨立補丁，不改動「多洛可儲物」本體，避免工坊更新覆蓋。涵蓋全部 11 台轉換模式加工設備與垃圾分解機：左鍵整格放入/取出，右鍵 1 個，Shift+右鍵一半，Shift+左鍵按 F8 設定的自訂數量放入/取出（預設 10，可調 1~999）。另新增「DSH 加工時間倍率」（預設 10），加速大醃製罐 / 大釀酒桶 / 電力烘乾箱 / 窖藏架的並行加工。Q/E/F 已屏蔽，操作提示欄即時顯示目前數量。",
+    "english": "A standalone patch that does not modify Doloc Town Shared Storage, so workshop updates cannot overwrite it. Covers all 11 conversion-mode machines plus the garbage shredder: left click moves one whole slot, right click moves 1 item, Shift+Right Click moves half, and Shift+Left Click moves a configurable amount (default 10, range 1~999). Adds a configurable DSH processing speed multiplier (default 10) for the 4 Shared Storage machines that previously bypassed all speed mods. Q/E/F are blocked; the native operation tip bar shows the current amount."
+  }
+}

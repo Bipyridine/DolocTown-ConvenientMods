@@ -1,0 +1,15 @@
+{
+  "ManifestVersion": 2,
+  "UniqueID": "Local.ProcessingBatchTuner",
+  "Name": "加工批量操作",
+  "Author": "Local",
+  "Version": "1.2.1",
+  "Description": "为全部 11 台转换模式加工设备与垃圾分解机提供左键整格、右键单件、Shift+右键一半、Shift+左键自定义数量四档操作；另为多洛可储物并行加工提供可配置耗时倍率（默认 10）。屏蔽 Q/E/F 防止物品丢失并同步提示栏。",
+  "Type": "CodeMod",
+  "CodeModKind": "Advanced",
+  "MinimumDTMApiVersion": "0.7.7",
+  "EntryDll": "Local.ProcessingBatchTuner.dll",
+  "EntryType": "Local.ProcessingBatchTuner.ModEntry",
+  "HarmonyOwner": "Local.ProcessingBatchTuner",
+  "Dependencies": []
+}

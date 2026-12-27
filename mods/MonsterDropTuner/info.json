@@ -1,0 +1,23 @@
+{
+  "name": "敌人掉落调节器",
+  "author": "Local",
+  "version": "1.0.0",
+  "description": "独立调节敌人掉落倍率与掉落权重，屏蔽采集工具倍率对敌人掉落的串扰。",
+  "tags": [
+    "Mod",
+    "Gameplay",
+    "Functional",
+    "DTMAPI",
+    "Chinese"
+  ],
+  "localized_name": {
+    "schinese": "敌人掉落调节器",
+    "tchinese": "敵人掉落調節器",
+    "english": "Monster Drop Tuner"
+  },
+  "localized_description": {
+    "schinese": "独立设置敌人掉落倍率与部分物品掉落权重（相对概率），并屏蔽「多洛可优化」采集工具倍率在击败敌人时的串扰。配置位于 DTMAPI/config/Local.MonsterDropTuner.json。",
+    "tchinese": "獨立設定敵人掉落倍率與部分物品掉落權重（相對機率），並屏蔽「多洛可優化」採集工具倍率在擊敗敵人時的串擾。設定檔位於 DTMAPI/config/Local.MonsterDropTuner.json。",
+    "english": "Independently adjusts monster drop multipliers and item drop weights, and suppresses the gathering-tool multiplier bleed from Doloc Town QoL onto monster drops. Config: DTMAPI/config/Local.MonsterDropTuner.json."
+  }
+}

@@ -1,0 +1,3 @@
+# 本目录用于存放预编译 DLL 以生成 GitHub Release 附件。
+# 覆盖根目录的 *.dll 忽略规则。
+!*.dll
